@@ -10,7 +10,7 @@ A pegasus-unicorn-changeling hybrid living on the edge of Ponyville. A rebelliou
   * Can manage Debian, openSUSE (SUSE Enterprise Linux) and Rocky Linux (Red Hat Enterprise Linux) servers.
   * Most comfortable with Debian with over 5 years of experience.
 * Familiar with both MarkDown and MediaWiki syntax.
-* Some experiences with MIDI and legacy synth modules dating back to the 1990s.
+* Experienced with technical details of MIDI and legacy synth modules dating back to the 1990s, spanning multiple manufacturers like Yamaha, Roland and KORG.
 * Available for hire for both IT-related work and translation/localization-related work. Contact me for full lingual capabilities.
   * Remote job offers and XMR/LTC payments only before I can ensure my own safety.
 
